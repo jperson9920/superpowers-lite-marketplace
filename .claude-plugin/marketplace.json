@@ -1,0 +1,14 @@
+{
+  "name": "superpowers-lite-marketplace",
+  "owner": {"name": "jperson9920"},
+  "plugins": [
+    {
+      "name": "superpowers-lite",
+      "source": {
+        "source": "github",
+        "repo": "jperson9920/superpowers-lite"
+      },
+      "description": "Superpowers without writing-skills (5.5k token savings)"
+    }
+  ]
+}
